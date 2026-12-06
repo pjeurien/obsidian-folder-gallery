@@ -1,12 +1,12 @@
 # Folder Gallery
 
-Browse images from any folder in your Obsidian vault in a responsive masonry gallery with note backlinks, filtering, and a lightbox viewer.
+Browse images from any folder in your Obsidian vault in a responsive gallery grid with note backlinks, filtering, and a lightbox viewer.
 
 ## Features
 
 - **Right-click any folder** in the file explorer and select **Open folder gallery** to open a dedicated gallery tab.
 - **Command palette**: Run **Folder Gallery: Open for current folder** to open the gallery for the active note's folder (or the vault root).
-- **Responsive masonry layout** with an adjustable thumbnail column width slider.
+- **Responsive grid layout** with an adjustable thumbnail column width slider.
 - **Filter & sort**: Search by filename/path, toggle **Include subfolders**, filter to **Unused only** (images not linked or embedded in any note), and sort by name or modified date.
 - **Note backlinks**: See which notes link or embed each image and click any pill to jump straight to that note (`Ctrl`/`Cmd` + click to open in a new tab).
 - **Lightbox viewer**: Click any image to view it full-size with keyboard navigation (`←` / `→` / `Esc`), linked notes, and quick actions to copy an embed link or open the file.

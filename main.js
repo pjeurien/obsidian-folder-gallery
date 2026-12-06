@@ -424,7 +424,7 @@ class FolderGalleryView extends ItemView {
       this.app.workspace.requestSaveLayout();
     });
 
-    const gridEl = container.createDiv({ cls: "fg-masonry" });
+    const gridEl = container.createDiv({ cls: "fg-grid" });
     gridEl.setCssProps({ "--fg-col-width": `${this.columnWidth}px` });
 
     this.renderGrid(gridEl, countBadge, folder);

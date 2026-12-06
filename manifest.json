@@ -1,9 +1,9 @@
 {
   "id": "folder-gallery",
   "name": "Folder Gallery",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minAppVersion": "1.6.0",
-  "description": "Browse images from any folder in a responsive masonry gallery with backlinks, filtering, and a lightbox viewer.",
+  "description": "Browse images from any folder in a responsive gallery with backlinks, filtering, and a lightbox viewer.",
   "author": "Patriek Jeuriens",
   "authorUrl": "https://github.com/pjeurien",
   "isDesktopOnly": false
