@@ -1,8 +1,8 @@
 {
   "id": "folder-gallery",
   "name": "Folder Gallery",
-  "version": "1.0.1",
-  "minAppVersion": "1.4.0",
+  "version": "1.0.2",
+  "minAppVersion": "1.6.0",
   "description": "Browse images from any folder in a responsive masonry gallery with backlinks, filtering, and a lightbox viewer.",
   "author": "Patriek Jeuriens",
   "authorUrl": "https://triekster.nl",
